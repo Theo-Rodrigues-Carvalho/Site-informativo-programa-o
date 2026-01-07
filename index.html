@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Interativo com HTML, CSS e JS</title>
+
+  <!-- Arquivo CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Site Interativo de Estudos</h1>
+
+  <nav>
+    <ul class="menu">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#recursos">Recursos</a></li>
+      <li><a href="#artigos">Artigos</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="https://developer.mozilla.org/pt-BR/" target="_blank">MDN (Externo)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section id="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>Este site demonstra o uso integrado de HTML semântico, CSS e JavaScript.</p>
+  </section>
+
+  <section id="recursos">
+    <h2>Recursos Utilizados</h2>
+
+    <article>
+      <h3>Funcionalidades</h3>
+      <ul>
+        <li>Estrutura semântica</li>
+        <li>Listas ordenadas e não ordenadas</li>
+        <li>Links internos e externos</li>
+        <li>Interatividade com JavaScript</li>
+      </ul>
+    </article>
+
+    <article>
+      <h3>Etapas do Desenvolvimento</h3>
+      <ol>
+        <li>Criação do HTML</li>
+        <li>Aplicação do CSS</li>
+        <li>Implementação do JavaScript</li>
+      </ol>
+    </article>
+  </section>
+
+  <section id="artigos">
+    <h2>Artigos</h2>
+
+    <article class="card">
+      <h3>Por que usar HTML Semântico?</h3>
+      <p>A organização do código melhora a acessibilidade e o SEO.</p>
+      <button onclick="mostrarAviso()">Saiba mais</button>
+    </article>
+
+    <article class="card">
+      <h3>CSS com Transições</h3>
+      <p>Transições deixam a navegação mais suave e agradável.</p>
+      <button onclick="animarCard(this)">Aplicar Animação</button>
+    </article>
+  </section>
+
+  <section id="contato">
+    <h2>Interação com JavaScript</h2>
+    <p>Clique no botão abaixo para exibir uma mensagem:</p>
+
+    <button id="btnMensagem">Mostrar Mensagem</button>
+
+    <p id="mensagem" class="oculto">
+      Obrigado por visitar o site! 🎉
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Projeto educacional — HTML • CSS • JavaScript</p>
+</footer>
+
+<!-- Arquivo JS externo -->
+<script src="script.js"></script>
+
+</body>
+</html>
